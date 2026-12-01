@@ -1,0 +1,30 @@
+- p95 / p99 latency
+- Tail latency amplification
+- Connection pooling
+- Backpressure
+- Rate limiting
+- Idempotency keys
+- Retry with backoff + jitter
+- Circuit breakers
+- Bulkheads
+- Timeouts
+- Reading query plans
+- Index selectivity
+- Write amplification
+- Read amplification
+- Consistent hashing
+- Sharding keys
+- Hot partitions
+- Replication lag
+- Strong vs eventual consistency
+- Optimistic locking
+- Pessimistic locking
+- Change Data Capture
+- Outbox pattern
+- Dead-letter queues
+- At-least-once delivery
+- Cache invalidation
+- Cache stampede protection
+- Graceful degradation
+- SLOs / error budgets
+- Correlation IDs + tracing

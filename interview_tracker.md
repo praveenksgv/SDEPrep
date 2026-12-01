@@ -55,3 +55,7 @@ Convin AI(Money I have asked: Total: 45LPA, Fixed - 42LPA(minimum) - They seemed
 
 Palo Alto(Money I have asked: Total: 40-45LPA, He said he will get me a good deal, depends on interview as well)
 1. Round 1(19 November 2026) - Hiring manager(Exploratory)
+
+
+Pysarum ai -  AI Engineer role
+1. Overall round(29 Nov)  - Done
